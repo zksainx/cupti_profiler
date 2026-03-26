@@ -1,0 +1,6 @@
+.claude/
+*.so
+*.json
+*.DS_Store
+AGENTS*
+CLAUDE*

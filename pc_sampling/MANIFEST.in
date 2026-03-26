@@ -1,0 +1,4 @@
+include src/*.cpp
+include src/*.h
+include Makefile
+include README.md
